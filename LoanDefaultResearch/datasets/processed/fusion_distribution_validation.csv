@@ -1,0 +1,7 @@
+attribute,donor_mean,donor_sd,transferred_mean,transferred_sd
+revol_bal,17067.7093,23733.6994,10622.4457,6779.5107
+open_acc,11.8139,5.7108,10.4445,2.8687
+total_acc,24.4359,12.0805,21.272,6.8292
+mort_acc,1.5272,1.8903,0.9335,1.1931
+pub_rec_any,0.1616,0.3681,0.1726,0.1694
+bankruptcy_any,0.1209,0.326,0.1337,0.1522

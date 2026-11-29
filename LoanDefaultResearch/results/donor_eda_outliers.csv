@@ -1,0 +1,13 @@
+Feature,Outlier_Count,Outlier_Percentage,Maximum,99.9th_Percentile
+delinq_2yrs,9451,18.9,25.0,9.0
+revol_bal,3004,6.01,1298783.0,269113.602
+annual_inc,2574,5.15,950000.0,550008.128
+inq_last_6mths,2232,4.46,11.0,5.0
+mort_acc,2078,4.26,47.0,12.0
+fico,1497,2.99,847.5,827.0
+cred_hist_years,1427,2.85,68.58,48.17
+open_acc,1266,2.53,74.0,42.0
+total_acc,1128,2.26,151.0,84.0
+loan_amnt,631,1.26,40000.0,40000.0
+revol_util,3,0.01,166.9,102.0
+emp_length_years,0,0.0,10.0,10.0

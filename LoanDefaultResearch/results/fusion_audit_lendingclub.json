@@ -1,0 +1,51 @@
+{
+  "n_donors_used": 47720,
+  "tau_95pct_rank5_distance": 0.09772045492425296,
+  "support_income": [
+    22000.0,
+    275000.0
+  ],
+  "support_loan_amnt": [
+    1600.0,
+    40000.0
+  ],
+  "train": {
+    "n": 25932,
+    "eligible": 22829,
+    "below_income_support": 1178,
+    "above_income_support": 149,
+    "below_loan_support": 725,
+    "above_loan_support": 0,
+    "outside_support_any": 1910,
+    "poor_match_within_support": 1193
+  },
+  "test": {
+    "n": 6484,
+    "eligible": 5691,
+    "below_income_support": 296,
+    "above_income_support": 44,
+    "below_loan_support": 189,
+    "above_loan_support": 0,
+    "outside_support_any": 497,
+    "poor_match_within_support": 296
+  },
+  "default_rate_train": {
+    "eligible": 0.20272460466949932,
+    "not_eligible": 0.33612632935868514,
+    "outside_support": 0.4664921465968586,
+    "poor_match_within_support": 0.12740989103101424
+  },
+  "default_rate_test": {
+    "eligible": 0.2017220172201722,
+    "not_eligible": 0.34047919293820933,
+    "outside_support": 0.4647887323943662,
+    "poor_match_within_support": 0.13175675675675674
+  },
+  "recipients_matched_to_pooled_donors(OTHER)": 106,
+  "donor_reuse_train": {
+    "distinct_donors_used": 24875,
+    "max_times_one_donor_used": 48,
+    "median_times_used": 3.0,
+    "share_of_donors_used": 0.5212699077954736
+  }
+}

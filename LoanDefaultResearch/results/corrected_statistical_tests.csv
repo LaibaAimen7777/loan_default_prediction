@@ -1,0 +1,271 @@
+Comparison_Type,Dataset,Dataset_A,Dataset_B,Model,Metric,Strategy_A,Strategy_B,Mean_Difference,T_Statistic,P_Value,Holm_P_Value,Significant
+Strategy Comparison,Original,Original,Original,Logistic Regression,F1,Baseline,SMOTENC,-0.027168731027924168,-3.889029175154671,0.0006971346401535389,0.0027885385606141555,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,F1,Baseline,Random_Over_Sampling,-0.02872843962543704,-4.125466566841615,0.00038356475549426147,0.002301388532965569,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,F1,Baseline,Random_Under_Sampling,-0.027227573087787227,-4.0329624959472765,0.00048478236056006635,0.002423911802800332,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,F1,SMOTENC,Random_Over_Sampling,-0.0015597085975128698,-0.972350962625529,0.34057471842005743,0.9631687208156069,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,F1,SMOTENC,Random_Under_Sampling,-5.884205986305791e-05,-0.03507736147253322,0.9723081721735696,0.9723081721735696,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,F1,Random_Over_Sampling,Random_Under_Sampling,0.001500866537649812,1.0132314200723538,0.32105624027186896,0.9631687208156069,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,Recall,Baseline,SMOTENC,-0.30738844991414743,-46.30847623259613,5.47297848831526e-25,2.189191395326104e-24,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,Recall,Baseline,Random_Over_Sampling,-0.31077391635394574,-55.285121899492815,8.091948420702119e-27,4.8551690524212714e-26,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,Recall,Baseline,Random_Under_Sampling,-0.31042124482359434,-53.71114600913131,1.609845994357544e-26,8.049229971787721e-26,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,Recall,SMOTENC,Random_Over_Sampling,-0.0033854664397983125,-1.674423235591981,0.10703157535111994,0.3210947260533598,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,Recall,SMOTENC,Random_Under_Sampling,-0.003032794909446892,-1.1189408366951086,0.27423991366112155,0.5484798273222431,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,Recall,Random_Over_Sampling,Random_Under_Sampling,0.00035267153035142053,0.18566177496793557,0.85427022729954,0.85427022729954,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,PR_AUC,Baseline,SMOTENC,0.008924518958299434,8.561954639435418,9.29596372493959e-09,4.6479818624697954e-08,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,PR_AUC,Baseline,Random_Over_Sampling,0.007400380712165422,9.804032747439006,7.224740312832805e-10,4.334844187699683e-09,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,PR_AUC,Baseline,Random_Under_Sampling,0.006819924965820738,8.061507825593226,2.755145387559627e-08,1.1020581550238508e-07,True
+Strategy Comparison,Original,Original,Original,Logistic Regression,PR_AUC,SMOTENC,Random_Over_Sampling,-0.0015241382461340124,-1.5223162017672824,0.1409980825967337,0.2819961651934674,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,PR_AUC,SMOTENC,Random_Under_Sampling,-0.002104593992478696,-2.478864612738217,0.020599327826505767,0.0617979834795173,False
+Strategy Comparison,Original,Original,Original,Logistic Regression,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,-0.0005804557463446835,-0.7190534106081455,0.47905135143359334,0.47905135143359334,False
+Strategy Comparison,Original,Original,Original,Random Forest,F1,Baseline,SMOTENC,-0.012291089555061894,-2.989337222076002,0.00636487470254527,0.017469732132638124,True
+Strategy Comparison,Original,Original,Original,Random Forest,F1,Baseline,Random_Over_Sampling,-0.016429899400802986,-3.7190350731346706,0.0010682228670495938,0.004272891468198375,True
+Strategy Comparison,Original,Original,Original,Random Forest,F1,Baseline,Random_Under_Sampling,0.018512730836223828,3.02673842082649,0.005823244044212708,0.017469732132638124,True
+Strategy Comparison,Original,Original,Original,Random Forest,F1,SMOTENC,Random_Over_Sampling,-0.004138809845741092,-1.1791997349517973,0.24987686473623177,0.24987686473623177,False
+Strategy Comparison,Original,Original,Original,Random Forest,F1,SMOTENC,Random_Under_Sampling,0.03080382039128572,6.57490909327794,8.436579374895874e-07,5.061947624937525e-06,True
+Strategy Comparison,Original,Original,Original,Random Forest,F1,Random_Over_Sampling,Random_Under_Sampling,0.03494263023702681,6.339508414082026,1.4875427848337442e-06,7.437713924168721e-06,True
+Strategy Comparison,Original,Original,Original,Random Forest,Recall,Baseline,SMOTENC,-0.10089911350410617,-20.57814180681004,9.371863413899517e-17,3.748745365559807e-16,True
+Strategy Comparison,Original,Original,Original,Random Forest,Recall,Baseline,Random_Over_Sampling,-0.11514669525829585,-24.652176399910676,1.4832809298101265e-18,7.416404649050632e-18,True
+Strategy Comparison,Original,Original,Original,Random Forest,Recall,Baseline,Random_Under_Sampling,-0.19266354334195746,-31.49326222880618,4.929531735800134e-21,2.9577190414800803e-20,True
+Strategy Comparison,Original,Original,Original,Random Forest,Recall,SMOTENC,Random_Over_Sampling,-0.014247581754189694,-4.521055473118201,0.00014038317644283696,0.00014038317644283696,True
+Strategy Comparison,Original,Original,Original,Random Forest,Recall,SMOTENC,Random_Under_Sampling,-0.09176442983785126,-19.343055090929642,3.81655484542253e-16,1.144966453626759e-15,True
+Strategy Comparison,Original,Original,Original,Random Forest,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.07751684808366159,-13.602700814530543,8.945347232421878e-13,1.7890694464843756e-12,True
+Strategy Comparison,Original,Original,Original,Random Forest,PR_AUC,Baseline,SMOTENC,0.009910906338195349,9.119351088488717,2.8819310947858895e-09,1.729158656871534e-08,True
+Strategy Comparison,Original,Original,Original,Random Forest,PR_AUC,Baseline,Random_Over_Sampling,0.004476249228657387,4.685321124077671,9.243199311539127e-05,0.0003697279724615651,True
+Strategy Comparison,Original,Original,Original,Random Forest,PR_AUC,Baseline,Random_Under_Sampling,0.010692626350684681,7.918717840564893,3.779470996269006e-08,1.889735498134503e-07,True
+Strategy Comparison,Original,Original,Original,Random Forest,PR_AUC,SMOTENC,Random_Over_Sampling,-0.005434657109537961,-3.9951198602019367,0.0005334452778547597,0.0016003358335642793,True
+Strategy Comparison,Original,Original,Original,Random Forest,PR_AUC,SMOTENC,Random_Under_Sampling,0.0007817200124893331,0.5649182059224063,0.5773722420132399,0.5773722420132399,False
+Strategy Comparison,Original,Original,Original,Random Forest,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,0.006216377122027295,3.768692461194777,0.0009432974883304359,0.0018865949766608719,True
+Strategy Comparison,Original,Original,Original,XGBoost,F1,Baseline,SMOTENC,0.005075271618803363,2.282228975783804,0.03163361698135427,0.09490085094406281,False
+Strategy Comparison,Original,Original,Original,XGBoost,F1,Baseline,Random_Over_Sampling,-0.0018992501551578877,-0.5040500745262115,0.6188221918152477,0.6188221918152477,False
+Strategy Comparison,Original,Original,Original,XGBoost,F1,Baseline,Random_Under_Sampling,0.03075792001716842,6.598963983880979,7.964446285192678e-07,3.982223142596339e-06,True
+Strategy Comparison,Original,Original,Original,XGBoost,F1,SMOTENC,Random_Over_Sampling,-0.006974521773961251,-1.8847427760148734,0.07163099929381497,0.14326199858762995,False
+Strategy Comparison,Original,Original,Original,XGBoost,F1,SMOTENC,Random_Under_Sampling,0.02568264839836506,5.768014973073157,6.043595762017244e-06,2.4174383048068974e-05,True
+Strategy Comparison,Original,Original,Original,XGBoost,F1,Random_Over_Sampling,Random_Under_Sampling,0.032657170172326305,7.829285379066379,4.613354544796697e-08,2.768012726878018e-07,True
+Strategy Comparison,Original,Original,Original,XGBoost,Recall,Baseline,SMOTENC,0.0004584916361715141,0.17091292593643428,0.8657250002200857,0.8657250002200857,False
+Strategy Comparison,Original,Original,Original,XGBoost,Recall,Baseline,Random_Over_Sampling,-0.12897180461350796,-28.222658955099888,6.408120015056884e-20,2.5632480060227537e-19,True
+Strategy Comparison,Original,Original,Original,XGBoost,Recall,Baseline,Random_Under_Sampling,-0.195167206644446,-39.50243886041064,2.3680243682716702e-23,1.184012184135835e-22,True
+Strategy Comparison,Original,Original,Original,XGBoost,Recall,SMOTENC,Random_Over_Sampling,-0.1294302962496795,-27.092447255368466,1.6605556656570384e-19,4.981666996971115e-19,True
+Strategy Comparison,Original,Original,Original,XGBoost,Recall,SMOTENC,Random_Under_Sampling,-0.19562569828061752,-40.05382334320367,1.7060056662163333e-23,1.0236033997298e-22,True
+Strategy Comparison,Original,Original,Original,XGBoost,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.06619540203093802,-11.653987214866735,2.284811268790951e-11,4.569622537581902e-11,True
+Strategy Comparison,Original,Original,Original,XGBoost,PR_AUC,Baseline,SMOTENC,0.010239445664631064,6.1372898872894055,2.433414771074876e-06,1.4600488626449258e-05,True
+Strategy Comparison,Original,Original,Original,XGBoost,PR_AUC,Baseline,Random_Over_Sampling,0.005136216081644913,3.8416980466349395,0.0007853115048171519,0.0031412460192686074,True
+Strategy Comparison,Original,Original,Original,XGBoost,PR_AUC,Baseline,Random_Under_Sampling,0.011322214296154338,6.064181796083409,2.9104563027177334e-06,1.4600488626449258e-05,True
+Strategy Comparison,Original,Original,Original,XGBoost,PR_AUC,SMOTENC,Random_Over_Sampling,-0.005103229582986151,-3.6288106937631013,0.0013381077218984566,0.00401432316569537,True
+Strategy Comparison,Original,Original,Original,XGBoost,PR_AUC,SMOTENC,Random_Under_Sampling,0.0010827686315232742,0.5424085535185202,0.5925385747942863,0.5925385747942863,False
+Strategy Comparison,Original,Original,Original,XGBoost,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,0.006185998214509425,3.1756536367598422,0.0040736123669557825,0.008147224733911565,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,F1,Baseline,SMOTENC,-0.019863504776636655,-3.5465109901766714,0.001641880600133574,0.006567522400534296,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,F1,Baseline,Random_Over_Sampling,-0.02572490141428875,-4.365138319929328,0.00020871731258590456,0.0012523038755154273,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,F1,Baseline,Random_Under_Sampling,-0.02471219294219941,-4.102957752681257,0.0004060748805727488,0.002030374402863744,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,F1,SMOTENC,Random_Over_Sampling,-0.0058613966376520965,-3.295518184774904,0.003045017918859303,0.009135053756577909,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,F1,SMOTENC,Random_Under_Sampling,-0.004848688165562756,-2.1732750181012213,0.03985512121525144,0.07971024243050288,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,F1,Random_Over_Sampling,Random_Under_Sampling,0.001012708472089341,0.6963640390527172,0.4928905659053324,0.4928905659053324,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,Recall,Baseline,SMOTENC,-0.2953975868043416,-67.2533635322879,7.554240363450647e-29,3.7771201817253234e-28,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,Recall,Baseline,Random_Over_Sampling,-0.3014636117132446,-74.77456099373401,6.001916637535197e-30,3.601149982521118e-29,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,Recall,Baseline,Random_Under_Sampling,-0.3012870894809221,-65.50370303378767,1.4174733855542438e-28,5.669893542216975e-28,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,Recall,SMOTENC,Random_Over_Sampling,-0.006066024908903027,-2.5124152501546675,0.019117906171225867,0.0573537185136776,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,Recall,SMOTENC,Random_Under_Sampling,-0.005889502676580496,-1.8409046019584465,0.07803175623771327,0.15606351247542655,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,Recall,Random_Over_Sampling,Random_Under_Sampling,0.00017652223232253128,0.08047869842447239,0.9365238864499141,0.9365238864499141,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,PR_AUC,Baseline,SMOTENC,0.01036323686981325,6.98469086542488,3.1935093424370807e-07,1.2774037369748323e-06,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,PR_AUC,Baseline,Random_Over_Sampling,0.008089572244770938,8.013606177064785,3.06244607061024e-08,1.837467642366144e-07,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,PR_AUC,Baseline,Random_Under_Sampling,0.007152817101080951,7.586894241459418,7.961787693203029e-08,3.980893846601514e-07,True
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,PR_AUC,SMOTENC,Random_Over_Sampling,-0.002273664625042313,-1.482326133852706,0.1512661603483423,0.3025323206966846,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,PR_AUC,SMOTENC,Random_Under_Sampling,-0.0032104197687323,-2.3658623227671676,0.026406015843919745,0.07921804753175923,False
+Strategy Comparison,Fused,Fused,Fused,Logistic Regression,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,-0.0009367551436899868,-1.1458182185253447,0.2631674048400108,0.3025323206966846,False
+Strategy Comparison,Fused,Fused,Fused,Random Forest,F1,Baseline,SMOTENC,-0.01704768356333097,-4.783214818693749,7.206594512076371e-05,0.00021619783536229112,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,F1,Baseline,Random_Over_Sampling,-0.02015752412402259,-5.371693519202133,1.626460881397792e-05,6.505843525591168e-05,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,F1,Baseline,Random_Under_Sampling,0.016014177124972252,2.757645656574347,0.010952747783204944,0.021905495566409888,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,F1,SMOTENC,Random_Over_Sampling,-0.003109840560691621,-1.0813691769248381,0.29027945196517957,0.29027945196517957,False
+Strategy Comparison,Fused,Fused,Fused,Random Forest,F1,SMOTENC,Random_Under_Sampling,0.03306186068830322,6.825228643786563,4.649221573624427e-07,2.3246107868122136e-06,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,F1,Random_Over_Sampling,Random_Under_Sampling,0.036171701248994846,7.387671299509801,1.254059502585902e-07,7.524357015515412e-07,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,Recall,Baseline,SMOTENC,-0.08845044247100048,-22.944205302876423,7.767506840849396e-18,3.1070027363397585e-17,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,Recall,Baseline,Random_Over_Sampling,-0.08661594760273175,-27.29913636626214,1.3913345329878033e-19,6.956672664939016e-19,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,Recall,Baseline,Random_Under_Sampling,-0.20504399847718496,-33.084345573966274,1.5495825432501975e-21,9.297495259501185e-21,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,Recall,SMOTENC,Random_Over_Sampling,0.0018344948682687257,0.48964932744997397,0.6288278688014313,0.6288278688014313,False
+Strategy Comparison,Fused,Fused,Fused,Random Forest,Recall,SMOTENC,Random_Under_Sampling,-0.11659355600618451,-17.387652899957796,4.180480245808694e-15,8.360960491617388e-15,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.11842805087445321,-17.98914279351054,1.95458744055199e-15,5.8637623216559705e-15,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,PR_AUC,Baseline,SMOTENC,0.006534847219031903,4.372113148420373,0.00020504842283063156,0.0008201936913225262,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,PR_AUC,Baseline,Random_Over_Sampling,0.0024451665404145073,2.2732289059876742,0.03224914138811495,0.03224914138811495,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,PR_AUC,Baseline,Random_Under_Sampling,0.012136940683350033,7.813571972319739,4.7783480456642396e-08,2.867008827398544e-07,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,PR_AUC,SMOTENC,Random_Over_Sampling,-0.004089680678617396,-2.8877708857298767,0.008089218827568911,0.016178437655137823,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,PR_AUC,SMOTENC,Random_Under_Sampling,0.00560209346431813,3.0688052151030067,0.005266815580088328,0.015800446740264984,True
+Strategy Comparison,Fused,Fused,Fused,Random Forest,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,0.009691774142935525,5.591300841938958,9.382521419380259e-06,4.6912607096901295e-05,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,F1,Baseline,SMOTENC,0.006017085088134561,1.770597955591954,0.08933016150971806,0.17866032301943613,False
+Strategy Comparison,Fused,Fused,Fused,XGBoost,F1,Baseline,Random_Over_Sampling,-0.004971035448555106,-1.435716267209243,0.16398945340722176,0.17866032301943613,False
+Strategy Comparison,Fused,Fused,Fused,XGBoost,F1,Baseline,Random_Under_Sampling,0.03376991849516124,6.874871263971365,4.1347932143475945e-07,2.067396607173797e-06,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,F1,SMOTENC,Random_Over_Sampling,-0.010988120536689667,-3.45195317574891,0.002074510072547683,0.006223530217643049,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,F1,SMOTENC,Random_Under_Sampling,0.027752833407026677,5.598786653832081,9.208822890879534e-06,3.6835291563518136e-05,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,F1,Random_Over_Sampling,Random_Under_Sampling,0.03874095394371634,10.380760239620633,2.357488369600651e-10,1.4144930217603908e-09,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,Recall,Baseline,SMOTENC,0.00377369103947665,0.9402810007547006,0.356441735695836,0.356441735695836,False
+Strategy Comparison,Fused,Fused,Fused,XGBoost,Recall,Baseline,Random_Over_Sampling,-0.11761601752791179,-24.812840249544102,1.2763581919163872e-18,3.829074575749162e-18,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,Recall,Baseline,Random_Under_Sampling,-0.19051168138980182,-26.532156739664106,2.699615647461133e-19,1.3498078237305663e-18,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,Recall,SMOTENC,Random_Over_Sampling,-0.12138970856738844,-26.328771184930382,3.22810143964492e-19,1.3498078237305663e-18,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,Recall,SMOTENC,Random_Under_Sampling,-0.19428537242927846,-29.118040846825018,3.090818827530322e-20,1.8544912965181934e-19,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.07289566386189,-12.861600468612375,2.9358997032215723e-12,5.8717994064431446e-12,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,PR_AUC,Baseline,SMOTENC,0.009602912413984152,4.942141490154691,4.813638260613145e-05,0.00024068191303065726,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,PR_AUC,Baseline,Random_Over_Sampling,0.006679446488688025,3.4529407576070223,0.002069463235616896,0.008277852942467584,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,PR_AUC,Baseline,Random_Under_Sampling,0.014248285490662243,7.107927018426517,2.394216868521988e-07,1.4365301211131929e-06,True
+Strategy Comparison,Fused,Fused,Fused,XGBoost,PR_AUC,SMOTENC,Random_Over_Sampling,-0.002923465925296127,-1.5348555391162395,0.13789820033561015,0.13789820033561015,False
+Strategy Comparison,Fused,Fused,Fused,XGBoost,PR_AUC,SMOTENC,Random_Under_Sampling,0.00464537307667809,2.063219953417837,0.05006955945694436,0.10013911891388871,False
+Strategy Comparison,Fused,Fused,Fused,XGBoost,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,0.007568839001974217,3.3408908394972188,0.0027254409795876167,0.008277852942467584,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,F1,Baseline,SMOTENC,-0.020528069234153738,-2.9009580188260227,0.007842497091181533,0.03136998836472613,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,F1,Baseline,Random_Over_Sampling,-0.026786622808632785,-4.228448772515157,0.00029538705838159105,0.0017723223502895463,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,F1,Baseline,Random_Under_Sampling,-0.02622012624790149,-4.098954413910456,0.00041021351233108666,0.0020510675616554333,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,F1,SMOTENC,Random_Over_Sampling,-0.0062585535744790425,-2.6843211865846364,0.012963938778845729,0.03889181633653718,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,F1,SMOTENC,Random_Under_Sampling,-0.005692057013747749,-2.6669501053875364,0.013488878209434292,0.03889181633653718,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,F1,Random_Over_Sampling,Random_Under_Sampling,0.0005664965607312933,0.3194671508202285,0.7521365274604572,0.7521365274604572,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,Recall,Baseline,SMOTENC,-0.3019573767180228,-49.30665948046075,1.232780717831101e-25,4.931122871324404e-25,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,Recall,Baseline,Random_Over_Sampling,-0.3089401362764065,-75.05499232560831,5.4882337810673805e-30,3.2929402686404284e-29,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,Recall,Baseline,Random_Under_Sampling,-0.310103939895423,-65.549228175022,1.394158308216697e-28,6.9707915410834845e-28,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,Recall,SMOTENC,Random_Over_Sampling,-0.006982759558383642,-1.963702413631664,0.06125056331255893,0.12250112662511786,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,Recall,SMOTENC,Random_Under_Sampling,-0.00814656317740019,-2.5496890109980987,0.01758848597954748,0.052765457938642436,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.001163803619016548,-0.5541151077546582,0.5846267818393674,0.5846267818393674,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,PR_AUC,Baseline,SMOTENC,0.010821985062126994,6.649349704935395,7.060974536281684e-07,2.8243898145126736e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,PR_AUC,Baseline,Random_Over_Sampling,0.007781649243528976,11.123890301265861,5.903970578036206e-11,3.542382346821724e-10,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,PR_AUC,Baseline,Random_Under_Sampling,0.007348037723115564,8.294265171040607,1.6553397846658605e-08,8.276698923329302e-08,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,PR_AUC,SMOTENC,Random_Over_Sampling,-0.0030403358185980165,-1.757326534322546,0.09161339163116869,0.18322678326233738,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,PR_AUC,SMOTENC,Random_Under_Sampling,-0.0034739473390114294,-2.169154131800862,0.040200937691994384,0.12060281307598315,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Logistic Regression,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,-0.00043361152041341275,-0.5078275543336984,0.6162098743721536,0.6162098743721536,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,F1,Baseline,SMOTENC,-0.01691778727962832,-5.009724296111249,4.055677536133738e-05,0.00012167032608401213,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,F1,Baseline,Random_Over_Sampling,-0.019529345157946527,-6.869674474674508,4.185802750965313e-07,1.6743211003861252e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,F1,Baseline,Random_Under_Sampling,0.020135285832037542,3.3788772769784736,0.0024831353664451564,0.004966270732890313,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,F1,SMOTENC,Random_Over_Sampling,-0.002611557878318207,-0.733982815788652,0.4700696214621011,0.4700696214621011,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,F1,SMOTENC,Random_Under_Sampling,0.03705307311166586,7.037020903131344,2.825156262000911e-07,1.4125781310004555e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,F1,Random_Over_Sampling,Random_Under_Sampling,0.039664630989984066,7.487678088432432,9.976769724088467e-08,5.98606183445308e-07,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,Recall,Baseline,SMOTENC,-0.0838304702856832,-20.359668728505167,1.1947579490301622e-16,3.594665242059014e-16,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,Recall,Baseline,Random_Over_Sampling,-0.06873511564847835,-23.817585876442564,3.2858311424144214e-18,1.6429155712072107e-17,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,Recall,Baseline,Random_Under_Sampling,-0.20324496344466975,-30.803519238423902,8.284423596238673e-21,4.9706541577432036e-20,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,Recall,SMOTENC,Random_Over_Sampling,0.015095354637204851,3.851292029698348,0.0007665919021350931,0.0007665919021350931,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,Recall,SMOTENC,Random_Under_Sampling,-0.11941449315898653,-17.93271463534719,2.0971075356355315e-15,4.194215071271063e-15,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.1345098477961914,-20.616116695790506,8.986663105147535e-17,3.594665242059014e-16,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,PR_AUC,Baseline,SMOTENC,0.0058596335674301605,3.9526053482766415,0.0005938964126680242,0.002375585650672097,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,PR_AUC,Baseline,Random_Over_Sampling,0.0024510847780530743,2.2809018007666495,0.031723705753399174,0.06344741150679835,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,PR_AUC,Baseline,Random_Under_Sampling,0.012769494503512889,9.95131118365553,5.406691246221042e-10,3.244014747732625e-09,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,PR_AUC,SMOTENC,Random_Over_Sampling,-0.0034085487893770862,-2.1484266243080685,0.04198169417464543,0.06344741150679835,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,PR_AUC,SMOTENC,Random_Under_Sampling,0.006909860936082728,3.6204204757546132,0.0013663650327202632,0.004099095098160789,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,Random Forest,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,0.010318409725459814,6.687177949128347,6.451979179921829e-07,3.2259895899609143e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,F1,Baseline,SMOTENC,0.00484689597944437,1.360205304869851,0.1864053074430651,0.3728106148861302,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,F1,Baseline,Random_Over_Sampling,-0.0030145255796375768,-0.658827658611332,0.5162780551215765,0.5162780551215765,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,F1,Baseline,Random_Under_Sampling,0.03383722566097477,6.826390022625302,4.6364685370570176e-07,2.3182342685285086e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,F1,SMOTENC,Random_Over_Sampling,-0.007861421559081948,-1.8374755523640725,0.0785527046106504,0.23565811383195123,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,F1,SMOTENC,Random_Under_Sampling,0.0289903296815304,6.669253890122015,6.733552377135659e-07,2.6934209508542635e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,F1,Random_Over_Sampling,Random_Under_Sampling,0.036851751240612345,9.66932780209063,9.440488502241311e-10,5.664293101344787e-09,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,Recall,Baseline,SMOTENC,0.0023625698280617556,0.6101915510855261,0.547469872033169,0.547469872033169,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,Recall,Baseline,Random_Over_Sampling,-0.11225601939258326,-23.142804410382862,6.370686232383649e-18,1.9112058697150945e-17,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,Recall,Baseline,Random_Under_Sampling,-0.19181782159755728,-31.735982069533154,4.11705922240599e-21,2.0769394606620268e-20,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,Recall,SMOTENC,Random_Over_Sampling,-0.11461858922064501,-24.601976817244264,1.5548624181025095e-18,6.219449672410038e-18,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,Recall,SMOTENC,Random_Under_Sampling,-0.19418039142561905,-31.971378391661222,3.461565767770045e-21,2.0769394606620268e-20,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,Recall,Random_Over_Sampling,Random_Under_Sampling,-0.07956180220497401,-15.248257236196938,7.589811202671271e-14,1.5179622405342541e-13,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,PR_AUC,Baseline,SMOTENC,0.009180208565658652,5.924553141535072,4.1030454669707064e-06,2.0515227334853534e-05,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,PR_AUC,Baseline,Random_Over_Sampling,0.006435651685144758,4.134039158891891,0.0003753210703612301,0.0015012842814449204,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,PR_AUC,Baseline,Random_Under_Sampling,0.01323546161406144,7.072900956423178,2.597977544052001e-07,1.5587865264312006e-06,True
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,PR_AUC,SMOTENC,Random_Over_Sampling,-0.002744556880513893,-1.2594715597423893,0.21997144886506767,0.21997144886506767,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,PR_AUC,SMOTENC,Random_Under_Sampling,0.004055253048402787,2.3812180014584534,0.025537016030922573,0.051074032061845145,False
+Strategy Comparison,Fused_No_Eligibility,Fused_No_Eligibility,Fused_No_Eligibility,XGBoost,PR_AUC,Random_Over_Sampling,Random_Under_Sampling,0.00679980992891668,3.0000996524219836,0.006204267445282549,0.018612802335847646,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,F1,Baseline,Baseline,-0.016369195807870073,-4.37889431058302,0.000201543064995216,0.0006046291949856479,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,F1,Baseline,Baseline,-0.0021426760884796694,-0.8273578452518625,0.41618527576068953,0.41618527576068953,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,F1,Baseline,Baseline,0.014226519719390403,3.578124759292325,0.0015179511440137458,0.0030359022880274917,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,Recall,Baseline,Baseline,-0.01713950073421439,-4.43165635142513,0.00017623422197091056,0.0005287026659127317,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,Recall,Baseline,Baseline,-0.0016925312138234294,-0.6269504265120323,0.5366107931565891,0.5366107931565891,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,Recall,Baseline,Baseline,0.01544696952039096,3.682877276640471,0.0011692765766947747,0.0023385531533895495,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,PR_AUC,Baseline,Baseline,-0.01266187454595764,-6.649538256770807,7.057797795072486e-07,2.117339338521746e-06,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,PR_AUC,Baseline,Baseline,-0.0015353236343399867,-2.657022032943538,0.013797794013952085,0.013797794013952085,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,PR_AUC,Baseline,Baseline,0.011126550911617654,5.8158578695565835,5.367665927599643e-06,1.0735331855199285e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,F1,Baseline,Baseline,0.0037658417609470664,1.7744031460851202,0.08868456646325017,0.2660536993897505,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,F1,Baseline,Baseline,0.002711577509688432,1.2727388382625937,0.21530268901639424,0.4306053780327885,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,F1,Baseline,Baseline,-0.0010542642512586342,-0.5797874238615387,0.5674615175263598,0.5674615175263598,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,Recall,Baseline,Baseline,0.005642806641338208,2.624691452343646,0.014850388434447866,0.0445511653033436,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,Recall,Baseline,Baseline,0.002891546045731057,1.2922449027941207,0.2085768852534487,0.3421056528874082,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,Recall,Baseline,Baseline,-0.00275126059560715,-1.4110814823419064,0.1710528264437041,0.3421056528874082,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,PR_AUC,Baseline,Baseline,-0.002853758378944855,-2.2073486104294493,0.03709701296197584,0.1112910388859275,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,PR_AUC,Baseline,Baseline,-0.0014598857807989285,-1.151808918308836,0.26074476814582004,0.26074476814582004,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,PR_AUC,Baseline,Baseline,0.0013938725981459267,1.69219784149109,0.10355305670295792,0.20710611340591584,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,F1,Baseline,Baseline,0.003533857566998604,1.1531870191686542,0.2601897925737553,0.7805693777212659,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,F1,Baseline,Baseline,0.00325763721254952,0.9951722267925724,0.329580926344894,0.7805693777212659,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,F1,Baseline,Baseline,-0.0002762203544490838,-0.11579492806958855,0.9087785149786299,0.9087785149786299,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,Recall,Baseline,Baseline,0.006065714130324995,1.8327388727826195,0.07927725779629667,0.23783177338889,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,Recall,Baseline,Baseline,0.005995695716694244,1.6734023865537335,0.10723431221742538,0.23783177338889,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,Recall,Baseline,Baseline,-7.001841363075024e-05,-0.0201987944543655,0.9840517822812096,0.9840517822812096,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,PR_AUC,Baseline,Baseline,0.0033379636525109023,2.2648047992426346,0.03283513787521737,0.06567027575043474,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,PR_AUC,Baseline,Baseline,0.004366054440324638,3.386165039627041,0.002439103812523547,0.007317311437570641,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,PR_AUC,Baseline,Baseline,0.0010280907878137359,0.9591131912798925,0.34706509513314154,0.34706509513314154,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,F1,SMOTENC,SMOTENC,-0.009063969556582556,-3.450211828361154,0.0020834381020396558,0.0041668762040793115,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,F1,SMOTENC,SMOTENC,0.004497985705290759,2.2688075646404604,0.032555500068101595,0.032555500068101595,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,F1,SMOTENC,SMOTENC,0.013561955261873315,5.059517731222117,3.575150168806129e-05,0.00010725450506418388,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,Recall,SMOTENC,SMOTENC,-0.005148637624408549,-1.5938271711535434,0.1240608985221825,0.248121797044365,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,Recall,SMOTENC,SMOTENC,0.0037385419823011646,1.3911730989976947,0.17693627944200638,0.248121797044365,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,Recall,SMOTENC,SMOTENC,0.008887179606709714,2.645267618082347,0.014172117858223265,0.04251635357466979,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,PR_AUC,SMOTENC,SMOTENC,-0.011223156634443825,-5.2322784642200375,2.3104209922386085e-05,4.620841984477217e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,PR_AUC,SMOTENC,SMOTENC,0.0003621424694875719,0.31604782988050345,0.7546984510520176,0.7546984510520176,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,PR_AUC,SMOTENC,SMOTENC,0.011585299103931397,5.5834795960049,9.567551056322713e-06,2.870265316896814e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,F1,SMOTENC,SMOTENC,-0.0009907522473220087,-0.3555237573547078,0.7253030073207728,1.0,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,F1,SMOTENC,SMOTENC,-0.0019151202148779945,-0.46956388580561886,0.6429048994186063,1.0,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,F1,SMOTENC,SMOTENC,-0.0009243679675559857,-0.35761002728960806,0.7237609327478108,1.0,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,Recall,SMOTENC,SMOTENC,0.01809147767444389,4.219283592218408,0.0003023401339087823,0.0009070204017263469,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,Recall,SMOTENC,SMOTENC,0.019960189264154014,3.845561461088281,0.000777719704437032,0.001555439408874064,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,Recall,SMOTENC,SMOTENC,0.0018687115897101237,0.5469440136153964,0.5894671199154602,0.5894671199154602,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,PR_AUC,SMOTENC,SMOTENC,-0.006229817498108301,-4.204612826149085,0.0003138101393630863,0.000941430418089259,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,PR_AUC,SMOTENC,SMOTENC,-0.005511158551564117,-3.1180896077014255,0.004679746646429282,0.009359493292858564,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,PR_AUC,SMOTENC,SMOTENC,0.0007186589465441839,0.6937084472607602,0.49452510240836467,0.49452510240836467,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,F1,SMOTENC,SMOTENC,0.0044756710363298025,1.6483515252253107,0.11231152104831724,0.33693456314495174,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,F1,SMOTENC,SMOTENC,0.003029261573190527,0.9554196523866715,0.34889085399357345,0.6977817079871469,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,F1,SMOTENC,SMOTENC,-0.0014464094631392755,-0.5009814070853894,0.6209481089465605,0.6977817079871469,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,Recall,SMOTENC,SMOTENC,0.00938091353363013,3.563655004986625,0.0015734953292764985,0.004720485987829495,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,Recall,SMOTENC,SMOTENC,0.007899773908584486,2.4474592268062274,0.022081749726913204,0.04416349945382641,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,Recall,SMOTENC,SMOTENC,-0.0014811396250456444,-0.5698655688743496,0.5740650817021418,0.5740650817021418,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,PR_AUC,SMOTENC,SMOTENC,0.002701430401863991,1.2354836466829835,0.2286082607130511,0.4572165214261022,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,PR_AUC,SMOTENC,SMOTENC,0.003306817341352226,2.173494195918276,0.03983680361454321,0.11951041084362964,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,PR_AUC,SMOTENC,SMOTENC,0.000605386939488235,0.36873187599943635,0.7155604281642672,0.7155604281642672,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,F1,Random_Over_Sampling,Random_Over_Sampling,-0.013365657596721783,-6.0588948932698266,2.9484425883463466e-06,8.84532776503904e-06,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,F1,Random_Over_Sampling,Random_Over_Sampling,-0.0002008592716754132,-0.13886442937150445,0.8907159341467936,0.8907159341467936,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,F1,Random_Over_Sampling,Random_Over_Sampling,0.01316479832504637,5.64822905742453,8.140553741570143e-06,1.6281107483140286e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,Recall,Random_Over_Sampling,Random_Over_Sampling,-0.007829196093513265,-2.779693951397146,0.010408073964793749,0.031224221894381246,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,Recall,Random_Over_Sampling,Random_Over_Sampling,0.0001412488637158349,0.06813549303452475,0.946242263998489,0.946242263998489,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,Recall,Random_Over_Sampling,Random_Over_Sampling,0.0079704449572291,2.770448704454288,0.01063327360025843,0.031224221894381246,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,-0.011972683013352126,-5.812326607431834,5.414823002783846e-06,1.6244469008351537e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,-0.0011540551029764323,-2.1049464144762458,0.04594946779570152,0.04594946779570152,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,0.010818627910375694,4.979296535038412,4.3808158307549305e-05,8.761631661509861e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,F1,Random_Over_Sampling,Random_Over_Sampling,3.8217037727461546e-05,0.010367331825476419,0.9918139128815764,1.0,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,F1,Random_Over_Sampling,Random_Over_Sampling,-0.0003878682474551098,-0.08801560540648277,0.9305945736817016,1.0,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,F1,Random_Over_Sampling,Random_Over_Sampling,-0.0004260852851825714,-0.1535951914988122,0.8792131204918515,1.0,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,Recall,Random_Over_Sampling,Random_Over_Sampling,0.03417355429690231,6.665924499403542,6.787221048522177e-07,1.3574442097044355e-06,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,Recall,Random_Over_Sampling,Random_Over_Sampling,0.04930312565554856,8.844928832174547,5.103564425957579e-09,1.5310693277872737e-08,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,Recall,Random_Over_Sampling,Random_Over_Sampling,0.01512957135864625,5.446884867718772,1.3466699074401534e-05,1.3466699074401534e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,-0.004884841067187735,-3.9736845244034043,0.0005631221182226692,0.0016893663546680075,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,-0.0034850502314032416,-2.320418291899459,0.029139215164694837,0.058278430329389674,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,0.0013997908357844934,1.6216998818957127,0.11793288003645987,0.11793288003645987,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,F1,Random_Over_Sampling,Random_Over_Sampling,0.000462072273601386,0.17124708812489722,0.8654651288446793,1.0,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,F1,Random_Over_Sampling,Random_Over_Sampling,0.002142361788069831,0.6906151496207873,0.4964329303514634,1.0,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,F1,Random_Over_Sampling,Random_Over_Sampling,0.0016802895144684448,0.6627593906724681,0.5137999408836604,1.0,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,Recall,Random_Over_Sampling,Random_Over_Sampling,0.01742150121592118,4.123755651927251,0.00038523140661925014,0.0007704628132385003,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,Recall,Random_Over_Sampling,Random_Over_Sampling,0.02271148093761897,4.694126350458764,9.038507334108281e-05,0.00027115522002324846,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,Recall,Random_Over_Sampling,Random_Over_Sampling,0.005289979721697793,1.485630898722435,0.15039524000399326,0.15039524000399326,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,0.004881194059554015,2.7344298578516604,0.011555290957296965,0.02311058191459393,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,0.0056654900438244836,3.1308515482719415,0.0045383019661401295,0.013614905898420388,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,PR_AUC,Random_Over_Sampling,Random_Over_Sampling,0.0007842959842704689,0.5480882943228791,0.5886934376699661,0.5886934376699661,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,F1,Random_Under_Sampling,Random_Under_Sampling,-0.013853815662282254,-6.853548506712949,4.3482222678799e-07,1.3044666803639699e-06,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,F1,Random_Under_Sampling,Random_Under_Sampling,-0.0011352292485939319,-0.5565842044782525,0.5829647536590096,0.5829647536590096,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,F1,Random_Under_Sampling,Random_Under_Sampling,0.012718586413688322,5.858036556774112,4.8356026226869695e-06,9.671205245373939e-06,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,Recall,Random_Under_Sampling,Random_Under_Sampling,-0.008005345391542153,-2.9103202695580586,0.007671701466700588,0.023015104400101766,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,Recall,Random_Under_Sampling,Random_Under_Sampling,-0.0013752262856521335,-0.6081695327109037,0.5487878364574224,0.5487878364574224,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,Recall,Random_Under_Sampling,Random_Under_Sampling,0.00663011910589002,2.194064578251657,0.03815108841731624,0.07630217683463247,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Logistic Regression,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,-0.01232898241069743,-6.157159883678569,2.3180784609858914e-06,6.954235382957674e-06,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Logistic Regression,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,-0.0010072108770451615,-1.630585614676911,0.11603315234289077,0.11603315234289077,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Logistic Regression,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,0.011321771533652268,5.6142011726576,8.861340296604308e-06,1.7722680593208616e-05,True
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,F1,Random_Under_Sampling,Random_Under_Sampling,0.001267288049695492,0.35937040039073165,0.7224606727964163,0.7224606727964163,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,F1,Random_Under_Sampling,Random_Under_Sampling,0.004334132505502146,1.3648704316673066,0.18495387074779865,0.5548616122433959,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,F1,Random_Under_Sampling,Random_Under_Sampling,0.003066844455806654,1.17473983083767,0.2516231449563815,0.5548616122433959,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,Recall,Random_Under_Sampling,Random_Under_Sampling,-0.006737648493889332,-1.7567064448710858,0.09172128122668632,0.19149423124514167,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,Recall,Random_Under_Sampling,Random_Under_Sampling,-0.007689874056981254,-1.9430343269072625,0.06383141041504722,0.19149423124514167,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,Recall,Random_Under_Sampling,Random_Under_Sampling,-0.0009522255630919218,-0.3271413129519007,0.7463972711608233,0.7463972711608233,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,Random Forest,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,-0.0014094440462795045,-1.046800019664596,0.30562045205230093,0.6112409041046019,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,Random Forest,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,0.0006169823720292778,0.43878552466637477,0.664741769417566,0.664741769417566,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,Random Forest,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,0.002026426418308782,2.2794160467121682,0.03182483624747062,0.09547450874241187,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,F1,Random_Under_Sampling,Random_Under_Sampling,0.006545856044991423,1.973667689451989,0.060039336660014646,0.12376078031596852,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,F1,Random_Under_Sampling,Random_Under_Sampling,0.00633694285635587,2.156804002381618,0.04125359343865617,0.12376078031596852,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,F1,Random_Under_Sampling,Random_Under_Sampling,-0.0002089131886355533,-0.059033054846108844,0.9534145769420843,0.9534145769420843,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,Recall,Random_Under_Sampling,Random_Under_Sampling,0.010721239384969196,2.4616538837121067,0.02139990403208086,0.05207535564372833,False
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,Recall,Random_Under_Sampling,Random_Under_Sampling,0.009345080763582972,2.555554512461273,0.017358451881242777,0.05207535564372833,False
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,Recall,Random_Under_Sampling,Random_Under_Sampling,-0.0013761586213862254,-0.28039222441588546,0.7815793798396379,0.7815793798396379,False
+Dataset Comparison,Across Dataset Variants,Original,Fused,XGBoost,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,0.006264034847018807,4.4697466184953285,0.00015995888720188206,0.0003199177744037641,True
+Dataset Comparison,Across Dataset Variants,Original,Fused_No_Eligibility,XGBoost,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,0.006279301758231739,5.096645708620358,3.254536661496527e-05,9.76360998448958e-05,True
+Dataset Comparison,Across Dataset Variants,Fused,Fused_No_Eligibility,XGBoost,PR_AUC,Random_Under_Sampling,Random_Under_Sampling,1.5266911212932222e-05,0.013185857879141543,0.9895885133085794,0.9895885133085794,False

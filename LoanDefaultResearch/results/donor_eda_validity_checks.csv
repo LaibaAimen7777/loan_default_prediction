@@ -1,0 +1,13 @@
+Rule,Records,Percentage
+Annual income not positive,0,0.0
+Loan amount not positive,0,0.0
+Employment length outside 0-10 years,0,0.0
+Credit history negative,0,0.0
+Credit history above 60 years,2,0.004
+FICO outside 300-850,0,0.0
+Revolving balance negative,0,0.0
+Revolving utilisation negative,0,0.0
+Revolving utilisation above 100%,160,0.32
+Open accounts exceed total accounts,0,0.0
+Mortgage accounts exceed total accounts,0,0.0
+Bankruptcy flag set without a public record,0,0.0

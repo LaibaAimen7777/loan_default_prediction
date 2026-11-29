@@ -1,0 +1,5 @@
+Variable,Recipient_1%,Donor_1%,Recipient_25%,Donor_25%,Recipient_50%,Donor_50%,Recipient_75%,Donor_75%,Recipient_99%,Donor_99%,Recipients_Below_Donor_1%,Recipients_Above_Donor_99%
+Annual income,14400.0,21600.0,38542.0,49000.0,55000.0,68000.0,79218.0,95000.0,225000.0,275000.0,4.2,0.6
+Loan amount,1000.0,1600.0,5000.0,8000.0,8000.0,12875.0,12250.0,20000.0,29800.0,40000.0,2.8,0.0
+Credit history (years),2.0,3.748,3.0,11.168,4.0,14.667,8.0,19.915,17.0,38.502,36.5,0.0
+Employment length (years),0.0,0.0,2.0,2.0,4.0,6.0,7.0,10.0,10.0,10.0,0.0,0.0
